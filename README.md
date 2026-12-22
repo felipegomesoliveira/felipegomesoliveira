@@ -1,31 +1,33 @@
-### Seja bem vindo e não repara na bagunça 😅
+# Felipe Gomes de Oliveira
 
-<div align="center">
-  <a href="https://github.com/felipegomesoliveira">
-  <img height="180em" src="https://github-readme-stats-sigma-livid-95.vercel.app/api?username=felipegomesoliveira&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-sigma-livid-95.vercel.app/api/top-langs/?username=felipegomesoliveira&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+**Senior Backend Engineer | PHP/Laravel & Go | Pagamentos, logística e sistemas distribuídos**
 
-  
-  <div style="display: inline_block"><br>
-  <img align="center" alt="Felipe-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Felipe-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Felipe-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Felipe-laravel" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />
-  <img align="center" alt="Felipe-mySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
-  <img align="center" alt="Felipe-node" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
-  <img align="center" alt="Felipe-php" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg">
-  <img align="center" alt="Felipe-vue"height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg">
-  <img aling="center" alt="Felipe-golang" height="30" width="40" position="absolute" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" />
-</div>
-  
-  ##
-  
-  <div>
-  <a href = "mailto:felipegomesfullstack@gmail.com.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/devfelipegomes" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-  </div>
+Engenheiro de software sênior com 5 anos de experiência em produtos digitais de pagamentos e logística. Hoje atuo como Senior Developer e Tech Lead na Braip, liderando tecnicamente o time de logística e construindo serviços backend com PHP/Laravel, Go e Node.js.
 
-   ![Snake animation](https://github.com/felipegomesoliveira/felipegomesoliveira/blob/output/github-contribution-grid-snake.svg)
-  
+## Destaques
 
+- **Performance:** otimizei a API mobile com cache distribuído e refatoração de consultas, reduzindo o tempo de resposta de **30s para 2s**.
+- **Pagamentos em escala:** implementei autenticação, webhooks e processamento de **Pix em Go** (concorrência, goroutines, channels e context) numa operação de **milhares de pagamentos por dia**.
+- **Qualidade:** CI com GitHub Actions, testes unitários e de integração em paralelo, **mais de 2.000 asserções** e análise estática com SonarQube bloqueando PRs fora dos critérios.
+- **IA aplicada à engenharia:** dobrei as entregas do time de **50 para 100 cards por sprint** com LLMs, Spec-Driven Development e orquestração de agentes; construí um servidor **MCP em Go** para consultas de pedidos e relatórios.
+- **Produto e liderança:** avaliação de propostas técnicas com Produto e Design, critérios de aceitação, code reviews e mentoria.
+
+## Stack
+
+**Backend e dados:** PHP · Laravel · Go · Node.js · MySQL · PostgreSQL · MongoDB · Redis · RabbitMQ · microsserviços · APIs REST · webhooks
+
+**Engenharia e infraestrutura:** Docker · AWS · GitHub Actions · CI/CD · Sentry · observabilidade · SonarQube · SOLID · DDD · TDD
+
+**IA aplicada:** LLMs · agentes · MCP · Spec-Driven Development
+
+**Complementar:** JavaScript · TypeScript · Vue.js · React · React Native
+
+## Trajetória
+
+- **Braip** — Senior Developer / Tech Lead (2025–atual) · Junior a Middle Developer (2022–2024)
+- **Logzz** — Senior Developer (2024–2025): migração de plataforma sem perda de dados, motor de comissões e integrações com gateways numa operação cujo TPV mensal cresceu de R$ 5M para R$ 10M
+- **Ezcont** — Trainee Developer (2021–2022): sistemas fiscais para emissão de notas em todo o Brasil
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/devfelipegomes) · [felipegomesfullstack@gmail.com](mailto:felipegomesfullstack@gmail.com) · Governador Valadares, MG, Brasil (UTC-3)
